@@ -1,0 +1,13 @@
+<h1>SIGN UP</h1>
+<form method="post">
+    {% csrf_token %}
+<div>
+    Username: <input type="text" name="usernamesu" ></input> <br> <br>
+    Password: <input type="password" name="passwordsu" id="Myinput" >
+    <input type="checkbox" onclik="MyFunction()"> Show password
+</div>
+<br>
+<button type="submit">
+    Sign up
+</button>
+</form>

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My food shop</title>
+    <style>.form {text-align: center;}
+    </style>
+</head>
+
+<body>
+<h1 class="form">Checkout Form</h1>
+<h2>
+    <ul>Your cart</ul>
+</h2>
+<ul>
+    <table border="2" width="100%" >
+        <tr align="center">
+            <th>Food</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+
+        <tr align="center">
+            <td>Fried chicken</td>
+            <td>{{quantity}}</td>
+            <td>{{price}}</td>
+        </tr>
+        
+        <tr align="center">
+            <td>Cocacola</td>
+            <td>{{quantity}}</td>
+            <td>{{price}}</td>
+        </tr>
+    </table>
+</ul>
+<hr>
+<ul>
+    <h2>Your Identity</h2>
+<form method="POST">
+{% csrf_token %}
+{{ form.as_p }}
+<button type="submit">
+    submit
+    </button>
+</form>
+
+</ul>
+</body>
+</html>
